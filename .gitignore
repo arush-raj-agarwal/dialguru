@@ -1,0 +1,12 @@
+venv/
+.env
+.env.*
+__pycache__/
+.vscode/
+
+recording.wav
+recording.mp3
+recording_raw.mp3
+recording_clean.wav
+
+*.pyc
